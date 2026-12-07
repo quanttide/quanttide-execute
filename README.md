@@ -16,7 +16,6 @@
 
 | 路径 | 说明 |
 |------|------|
-| `apps/qtadmin` | 量潮管理后台——执行管理前台 (git submodule → qtadmin) |
 | `apps/qtcloud-execute` | 执行云服务 (git submodule → qtcloud-execute) |
 | `packages/quanttide-execute-toolkit` | 执行管理标准库 (git submodule → quanttide-execute-toolkit) |
 | `examples/quanttide-execute-lab` | 执行管理实验室 (git submodule → quanttide-execute-lab) |
